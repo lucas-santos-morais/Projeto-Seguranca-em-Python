@@ -38,6 +38,7 @@ Este projeto é focado em praticar meus conhecimentos na linguagem Python, com f
 ## 📍 OBSERVAÇÕES
 
 * Eu usei a biblioteca do Python "Time" que neste projeto deixei para o sistema operacional Windows.
+* A cada versão eu modifiquei algo na versão antiga, seja função ou estrutura.
 
 ### 🛠️ INSTRUÇÕES DE EXECUÇÃO
 
