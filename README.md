@@ -22,20 +22,22 @@ Este projeto é focado em praticar meus conhecimentos na linguagem Python, com f
 
 * Receber a senha do usuário 
 * Verificar a senha com base nas normas de segurança
-* Voltar a senha com os apontamentos necessários
 * Tratar erros
 
 ### V3° - Menu
 
 * Criar um menu para o usuário decidir qual programa usar
 * Tratar erros de entrada
-* Atualizar o README para o projeto funcionar no Windows 
-* Deixar salvo as versões antigas do código no Github
+
+### V4 - sincronizando os códigos
+
+* Montar as funções do código do "menu"
+* Juntar ambos os códigos, tratar cada função
+* Ajustar possíveis erros
 
 ## 📍 OBSERVAÇÕES
 
 * Eu usei a biblioteca do Python "Time" que neste projeto deixei para o sistema operacional Windows.
-* Deixei cada código que fiz separado em pastas de acordo com as versões.
 
 ### 🛠️ INSTRUÇÕES DE EXECUÇÃO
 

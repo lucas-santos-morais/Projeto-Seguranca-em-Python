@@ -10,6 +10,7 @@ import string
 import os
 import time
 
+
 def gerar_senha(tamanho, maiusculas=True, minusculas=True, numeros=True, simbolos=True):
 
     caracteres = ''
@@ -27,6 +28,7 @@ def gerar_senha(tamanho, maiusculas=True, minusculas=True, numeros=True, simbolo
         raise ValueError("Escolha pelo menos um tipo de caracter para gerar a senha.")
     
     return ''.join(secrets.choice(caracteres) for i in range(tamanho)) 
+
 
 def ler_entrada():
 
@@ -46,6 +48,7 @@ def ler_entrada():
             time.sleep(2)
             os.system('cls')
 
+
 def validar_resposta(pergunta):
     
     while True:
@@ -61,6 +64,7 @@ def validar_resposta(pergunta):
             print(f'Erro: {erro}')
             time.sleep(2)
             os.system('cls')
+
 
 def main():
 
@@ -80,6 +84,7 @@ def main():
     time.sleep(2)
 
     print(f'Senha gerada:{senha}')
+
 
 if __name__ == '__main__':
     main()

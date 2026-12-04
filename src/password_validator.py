@@ -9,6 +9,7 @@ import string
 import os
 import time
 
+
 """Váriavel que define o tamanho mínimo da senha."""
 TAMANHO_MINIMO = 8
 
@@ -23,6 +24,7 @@ def validar_senha(senha):
         'Símbolo': any(c in string.punctuation for c in senha),
     }
 
+
 def classificar_senha(criterios):
     """Classifica a senha de acordo com a quantidade de critérios atendidos."""
     atendidos = sum(criterios.values())
@@ -32,6 +34,7 @@ def classificar_senha(criterios):
     if atendidos >= 3:
         return 'Média'
     return 'Fraca'
+
 
 def main():
 
@@ -55,6 +58,7 @@ def main():
 
         print(f'\nForça da senha: {classificar_senha(criterios)}')
         break
+
 
 if __name__ == '__main__':
     main()
